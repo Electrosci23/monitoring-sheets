@@ -39,7 +39,7 @@ class UserCrudController extends CrudController
 
     public function store()
     {
-        Mail::to(request()->get('email'))->send(new SendPassword(request()->get('password')));
+        //Mail::to(request()->get('email'))->send(new SendPassword(request()->get('password')));
 
         return $this->traitStore();
     }
