@@ -123,7 +123,7 @@ class UserCrudController extends CrudController
             ->attributes([
                 'style' => 'display: none;'
             ])
-            ->value(Str::random(12));
+            ->value('password');
     }
 
     /**
